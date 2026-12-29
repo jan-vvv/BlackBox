@@ -1,0 +1,31 @@
+{
+  "name": "blackbox",
+  "version": "1.0.0",
+  "description": "A local-first Node.js toolkit for recording, replaying, and regression-testing AI agent executions.",
+  "main": "index.js",
+"scripts": {
+  "test": "vitest run",
+  "test:watch": "vitest",
+  "typecheck": "tsc --noEmit",
+   "lint":"eslint ."
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jan-vvv/blackbox.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jan-vvv/blackbox/issues"
+  },
+  "homepage": "https://github.com/jan-vvv/blackbox#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  }
+}
